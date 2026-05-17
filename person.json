@@ -1,0 +1,11 @@
+{
+    "fName": "Marten",
+    "lName": "Aolaid",
+    "age": "26",
+    "skills": [
+        "HTML/CSS",
+        "JavaScript",
+        "Git"
+    ]
+
+}
